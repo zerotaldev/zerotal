@@ -36,7 +36,7 @@
     "@zerotal/cache": "workspace:*"
   },
   "peerDependencies": {
-    "@simplewebauthn/server": "^14.1.0",
+    "@simplewebauthn/server": "^14.2.0",
     "reflect-metadata": "^0.2.2"
   },
   "peerDependenciesMeta": {
@@ -48,7 +48,7 @@
     }
   },
   "devDependencies": {
-    "@simplewebauthn/server": "^14.1.0",
+    "@simplewebauthn/server": "^14.2.0",
     "reflect-metadata": "^0.2.2",
     "typescript": "^5.8.0"
   },

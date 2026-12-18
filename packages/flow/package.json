@@ -55,13 +55,13 @@
     "typescript": "^5.8.0"
   },
   "devDependencies": {
-    "@alpinejs/anchor": "^3.17.5",
-    "@alpinejs/collapse": "^3.17.5",
-    "@alpinejs/focus": "^3.17.5",
-    "@alpinejs/mask": "^3.17.5",
-    "@alpinejs/morph": "^3.17.5",
-    "@alpinejs/persist": "^3.17.5",
-    "@alpinejs/resize": "^3.17.5",
+    "@alpinejs/anchor": "^3.17.6",
+    "@alpinejs/collapse": "^3.17.6",
+    "@alpinejs/focus": "^3.17.6",
+    "@alpinejs/mask": "^3.17.6",
+    "@alpinejs/morph": "^3.17.6",
+    "@alpinejs/persist": "^3.17.6",
+    "@alpinejs/resize": "^3.17.6",
     "@zerotal/broadcasting": "workspace:*",
     "@types/alpinejs": "^3.17.0",
     "@types/alpinejs__anchor": "^3.13.1",
@@ -70,7 +70,7 @@
     "@types/alpinejs__mask": "^3.13.4",
     "@types/alpinejs__persist": "^3.17.0",
     "@types/alpinejs__resize": "^3.14.0",
-    "alpinejs": "^3.17.5",
+    "alpinejs": "^3.17.6",
     "bun-types": "^1.4.5"
   },
   "peerDependencies": {

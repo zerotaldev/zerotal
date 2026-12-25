@@ -69,14 +69,14 @@
   "devDependencies": {
     "@eslint/js": "^9.13.0",
     "@zerotal/core": "workspace:*",
-    "@types/bun": "^1.4.5",
+    "@types/bun": "^1.5.0",
     "eslint": "^9.13.0",
     "eslint-config-prettier": "^9.1.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "typedoc": "^0.28.20",
     "typedoc-plugin-markdown": "^4.14.1",
     "typescript": "^5.8.0",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.77.0"
   },
   "workspaces": [
     "packages/*",
